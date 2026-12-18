@@ -16,7 +16,7 @@ Automatyzuję testy i buduję pipeline’y, które sprawdzają zmianę, zanim tr
 ## Doświadczenie
 
 **Młodszy tester automatyzujący (staż)**, ING Bank Śląski, Katowice, czerwiec – grudzień 2026<br>
-Pisałem i utrzymywałem testy automatyczne aplikacji i API w Javie (JUnit), testy wydajnościowe w JMeterze i testy komunikatów ISO 8583 w jPOS. Testy uruchamiałem w pipeline’ach CI/CD w Azure DevOps, analizowałem wyniki i zgłaszałem defekty zespołom developerskim.
+Testowałem aplikacje i API: pisałem i utrzymywałem testy automatyczne w Javie (JUnit), testy wydajnościowe w JMeterze i testy komunikatów ISO 8583 w jPOS. Testy uruchamiałem w pipeline’ach CI/CD w Azure DevOps, analizowałem wyniki i zgłaszałem defekty zespołom developerskim.
 
 **Associate Design Engineer I**, Fluor Corporation, kwiecień 2025 – marzec 2026<br>
 Modelowałem instalacje przemysłowe w SmartPlant 3D i wyszukiwałem kolizje między branżami w Navisworks.
